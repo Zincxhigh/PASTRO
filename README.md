@@ -132,7 +132,7 @@ Making a game takes time, patience, and a lot of effort. There were times when p
     }
 
 ---
-### FOR FADE SMOOTH FADE BETWEEN ROOM TRANSISTIONS
+### FOR SMOOTH FADE BETWEEN ROOM TRANSISTIONS
 ### Create 
 	image_xscale *= 100;
 	image_yscale *= 100;
@@ -159,12 +159,7 @@ https://lapse.hackclub.com/user/@zincx_high
 **PASTRO** is more than just a space game. It is a project that represents the fruling nights I sacrificed to make an alarm work or having the patience to test it out later.
 I am really proud of what I have overcame and want to build more games with better everything
 
----
 
-## Made for Hack Club
 
-This project was created as part of my journey with currently one of my main projects now.
-
-### Hack Club
 
 
